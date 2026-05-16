@@ -90,7 +90,7 @@ The dataset is downloaded automatically from TensorFlow's public storage — no 
 ### Option B — Local
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/climate-temperature-forecasting.git
+git clone https://github.com/Lchitiva/climate-temperature-forecasting.git
 cd climate-temperature-forecasting
 pip install torch torchmetrics pandas numpy matplotlib
 jupyter notebook climate_rnn_forecast.ipynb
